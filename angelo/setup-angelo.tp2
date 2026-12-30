@@ -30,7 +30,7 @@ ALWAYS
 			INT_VAR
 				infer_charsets = 1
 			STR_VAR
-				tra_path = ~%MOD_FOLDER%~
+				tra_path = EVAL ~%MOD_FOLDER%~
 				reload_array = cdreload
 				noconvert_array = cdnoconvert
 		END
